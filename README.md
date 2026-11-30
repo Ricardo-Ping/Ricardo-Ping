@@ -68,7 +68,7 @@
   <tr>
     <td><strong>2025</strong></td>
     <td><a href="https://doi.org/10.1016/j.engappai.2025.111560"><strong>MRTI-CR: A model based on multi-relationship and time-aware interest for personalized course recommendation</strong></a><br/>Authors: S Huang, Y Dong, Z Wang, N Zhou, Y Ping<br/>Engineering Applications of Artificial Intelligence 159, 111560, 2025</td>
-    <td><a href="https://doi.org/10.1016/j.engappai.2025.111560">DOI</a><br/><img src="https://ricardo-ping-publication-citation-badges.icardo--ing.workers.dev/badge.svg?label=OpenAlex&doi=10.1016%2Fj.engappai.2025.111560&fallback=3" alt="openalex citations 3"/></td>
+    <td><a href="https://doi.org/10.1016/j.engappai.2025.111560">DOI</a><br/><img src="https://ricardo-ping-publication-citation-badges.icardo--ing.workers.dev/badge.svg?label=OpenAlex&doi=10.1016%2Fj.engappai.2025.111560&fallback=4" alt="openalex citations 4"/></td>
   </tr>
   <tr>
     <td><strong>2025</strong></td>
