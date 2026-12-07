@@ -38,12 +38,12 @@
   <tr>
     <td><strong>2025</strong></td>
     <td><a href="https://doi.org/10.1007/s00521-025-11372-6"><strong>MRFFD: multimodal recommender based on feature fusion and decoupling</strong></a><br/>Authors: Y Ping, S Wang, Z Yang, Y Dong, R Jia<br/>Neural Computing and Applications 37 (21), 16599-16620, 2025</td>
-    <td><a href="https://doi.org/10.1007/s00521-025-11372-6">DOI</a><br/><img src="https://ricardo-ping-publication-citation-badges.icardo--ing.workers.dev/badge.svg?label=OpenAlex&doi=10.1007%2Fs00521-025-11372-6&fallback=3" alt="openalex citations 3"/></td>
+    <td><a href="https://doi.org/10.1007/s00521-025-11372-6">DOI</a><br/><img src="https://ricardo-ping-publication-citation-badges.icardo--ing.workers.dev/badge.svg?label=OpenAlex&doi=10.1007%2Fs00521-025-11372-6&fallback=4" alt="openalex citations 4"/></td>
   </tr>
   <tr>
     <td><strong>2025</strong></td>
     <td><a href="https://doi.org/10.1016/j.neucom.2025.131630"><strong>Grade: Generative Graph Contrastive Learning for Multimodal Recommendation</strong></a><br/>Authors: YC Ping, SQ Wang, ZY Yang, YQ Dong, MX Hu, PL Zhang<br/>Neurocomputing, 131630, 2025</td>
-    <td><a href="https://doi.org/10.1016/j.neucom.2025.131630">DOI</a><br/><img src="https://ricardo-ping-publication-citation-badges.icardo--ing.workers.dev/badge.svg?label=OpenAlex&doi=10.1016%2Fj.neucom.2025.131630&fallback=3" alt="openalex citations 3"/></td>
+    <td><a href="https://doi.org/10.1016/j.neucom.2025.131630">DOI</a><br/><img src="https://ricardo-ping-publication-citation-badges.icardo--ing.workers.dev/badge.svg?label=OpenAlex&doi=10.1016%2Fj.neucom.2025.131630&fallback=4" alt="openalex citations 4"/></td>
   </tr>
   <tr>
     <td><strong>2024</strong></td>
