@@ -38,7 +38,7 @@
   <tr>
     <td><strong>2025</strong></td>
     <td><a href="https://doi.org/10.1007/s00521-025-11372-6"><strong>MRFFD: multimodal recommender based on feature fusion and decoupling</strong></a><br/>Authors: Y Ping, S Wang, Z Yang, Y Dong, R Jia<br/>Neural Computing and Applications 37 (21), 16599-16620, 2025</td>
-    <td><a href="https://doi.org/10.1007/s00521-025-11372-6">DOI</a><br/><img src="https://ricardo-ping-publication-citation-badges.icardo--ing.workers.dev/badge.svg?label=OpenAlex&doi=10.1007%2Fs00521-025-11372-6&fallback=4" alt="openalex citations 4"/></td>
+    <td><a href="https://doi.org/10.1007/s00521-025-11372-6">DOI</a><br/><img src="https://ricardo-ping-publication-citation-badges.icardo--ing.workers.dev/badge.svg?label=OpenAlex&doi=10.1007%2Fs00521-025-11372-6&fallback=5" alt="openalex citations 5"/></td>
   </tr>
   <tr>
     <td><strong>2025</strong></td>
@@ -58,7 +58,7 @@
   <tr>
     <td><strong>2026</strong></td>
     <td><a href="https://doi.org/10.1016/j.bspc.2025.108481"><strong>MSSM-MFP: Medical semantic segmentation model based on multiscale fusion perception</strong></a><br/>Authors: P Zhang, Y Dong, J Li, L Jiang, M Hu, Y Ping<br/>Biomedical Signal Processing and Control 112, 108481, 2026</td>
-    <td><a href="https://doi.org/10.1016/j.bspc.2025.108481">DOI</a><br/><img src="https://ricardo-ping-publication-citation-badges.icardo--ing.workers.dev/badge.svg?label=OpenAlex&doi=10.1016%2Fj.bspc.2025.108481&fallback=4" alt="openalex citations 4"/></td>
+    <td><a href="https://doi.org/10.1016/j.bspc.2025.108481">DOI</a><br/><img src="https://ricardo-ping-publication-citation-badges.icardo--ing.workers.dev/badge.svg?label=OpenAlex&doi=10.1016%2Fj.bspc.2025.108481&fallback=6" alt="openalex citations 6"/></td>
   </tr>
   <tr>
     <td><strong>2025</strong></td>
